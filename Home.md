@@ -17,43 +17,36 @@ Flolink는 가족 간의 소통을 위한 플랫폼으로, 가족구성원들과
     <th>설명</th>
   </tr>
   <tr>
-    <td>Backend</td>
-    <td>Login/Logout</td>
+    <td rowspan='5' align="center">Backend</td>
+    <td rowspan='2' align="center">Login/Logout</td>
     <td>SpringSecurity FilterChain을 이용하여 구현</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
     <td>OAuth 2.0 | Kakao/Google Social Login Setting</td>
   </tr>
   <tr>
-    <td></td>
-    <td>보안</td>
+    <td align="center">보안</td>
     <td>JWT를 이용한 AccessToken, RefreshToken 생성 및 관리</td>
   </tr>
   <tr>
-    <td></td>
-    <td>SMS API</td>
+    <td align="center">SMS API</td>
     <td>SOLAPI api를 이용한 sms 점유인증 구현</td>
   </tr>
   <tr>
-    <td></td>
-    <td>Calendar</td>
+    <td align="center">Calendar</td>
     <td>이용자별 해당 날짜에 등록된 일정 반환 및 등록 (CRUD)</td>
   </tr>
   <tr>
-    <td>Team</td>
-    <td>TeamLeader</td>
+    <td rowspan='3' align="center">TeamLeader</td>
+    <td align="center">Cooperation </td>
     <td>Team Notion, GitLab, Jira등 협업 Tool 관리</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
+    <td align="center">Meeting </td>
     <td>Morning Daily Scrum, KPT회고 주도 진행</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
+    <td align="center">Presentation</td>
     <td>프로젝트 발표 및 서비스 소개 영상 제작(촬영/편집)</td>
   </tr>
 </table>
