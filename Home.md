@@ -1,1 +1,1 @@
-Welcome to the flolink wiki!
+# 🌱 Welcome to the flolink wiki!
