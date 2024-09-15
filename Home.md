@@ -7,7 +7,7 @@ Flolink는 가족 간의 소통을 위한 플랫폼으로, 가족구성원들과
 ## 2. 설계 기록
 - [요구사항](https://github.com/roccoIi/flolink/wiki/%EC%84%A4%EA%B3%841.-%EC%B0%A8%EB%B3%84%EC%A0%90-%EB%B0%8F-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)<br>
 - [Database](https://github.com/roccoIi/flolink/wiki/%EC%84%A4%EA%B3%842.-Database)<br>
-- [API](https://github.com/soddong/flolink/wiki#)
+- [API](https://github.com/roccoIi/flolink/wiki#)
 
 ## 3. 역할
 <table>
