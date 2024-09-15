@@ -52,7 +52,7 @@ Flolink는 가족 간의 소통을 위한 플랫폼으로, 가족구성원들과
 </table>
 
 ## 4. 구현기록
-- [SpringSecurity를 이용한 login/logout](/) (작성중)<br>
+- [SpringSecurity를 이용한 login/logout](https://github.com/roccoIi/flolink/wiki/%EA%B5%AC%ED%98%841.-SpringSecurity) (작성중)<br>
 - [JWT관리](/) (작성중)<br>
 - [SMS 점유인증](/) (작성중)<br>
 - [Calendar](/) (작성중)
