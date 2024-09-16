@@ -54,4 +54,4 @@ Flolink는 가족 간의 소통을 위한 플랫폼으로, 가족구성원들과
 ## 4. 구현기록
 - [SpringSecurity를 이용한 login/logout](https://github.com/roccoIi/flolink/wiki/%EA%B5%AC%ED%98%841.-SpringSecurity)<br>
 - [JWT관리](https://github.com/roccoIi/flolink/wiki/%EA%B5%AC%ED%98%842.-JWT)<br>
-- [SMS 점유인증](https://github.com/roccoIi/flolink/wiki/%EA%B5%AC%ED%98%843.-SMS-%EC%A0%90%EC%9C%A0%EC%9D%B8%EC%A6%9D) (작성중)<br>
+- [SMS 점유인증](https://github.com/roccoIi/flolink/wiki/%EA%B5%AC%ED%98%843.-SMS-%EC%A0%90%EC%9C%A0%EC%9D%B8%EC%A6%9D)<br>
